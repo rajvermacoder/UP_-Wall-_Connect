@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+.lang-toggle {
+    text-align: right;
+    padding: 10px;
+}
+
+.lang-toggle button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    background: linear-gradient(to right, #0b2c4d, #1f4f7a);
+    color: white;
+}
+
+.hero-card img {
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+.btn {
+    background: #f39c12;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+section {
+    background: white;
+    margin: 25px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.gallery-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery-grid img {
+    width: 300px;
+    border-radius: 8px;
+    transition: 0.4s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.15);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.testimonials {
+    background: #eef3f8;
+}
+
+.testimonial-box {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #f39c12;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: #0b2c4d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    font-size: 26px;
+    padding: 12px 15px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.contact-form {
+    background: #eef3f8;
+    text-align: center;
+}
+
+.contact-form form {
+    max-width: 450px;
+    margin: auto;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
